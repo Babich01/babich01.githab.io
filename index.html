@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Аренда электросамокатов по городу: поиск на карте, разблокировка по QR-коду, оплата в приложении.">
+<title>Самокат — аренда электросамокатов по городу</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js"></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M12 7v7M9 11.5l3 3 3-3M10.5 18.5h3"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-qr" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3"/><rect x="8" y="8" width="3" height="3"/><rect x="13" y="8" width="3" height="3"/><rect x="8" y="13" width="3" height="3"/><path d="M14 15h2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h3"/></symbol>
+</svg>
+<header class="top">
+  <div class="w bar">
+    <a class="logo" href="#top">Само<span>кат</span></a>
+    <nav class="menu" id="menu" aria-label="Основное меню">
+      <a href="#how">Как это работает</a>
+      <a href="#tariffs">Тарифы</a>
+      <a href="#pros">Плюсы</a>
+      <a href="#safety">Безопасность</a>
+      <a href="#download">Скачать</a>
+    </nav>
+    <button class="theme" id="theme-toggle" type="button" aria-pressed="false">Тёмная тема</button>
+    <button class="menu-btn" id="menu-btn" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="w hero">
+    <div>
+      <h1>Электросамокат рядом. Старт за 30 секунд</h1>
+      <p class="lead">Найдите самокат на карте, отсканируйте QR-код и поезжайте. Всё делается в мобильном приложении.</p>
+      <div class="cta">
+        <a class="btn" href="#download">Скачать приложение</a>
+        <a class="btn btn--line" href="#how">Начать кататься</a>
+      </div>
+      <ul class="stores">
+        <li><a href="#download">App Store</a></li>
+        <li><a href="#download">Google Play</a></li>
+        <li><a href="#download">RuStore</a></li>
+      </ul>
+    </div>
+    <img class="hero__img" src="images/app-map.png" width="480" height="880" alt="Экран приложения: карта с самокатами, зона покрытия и кнопка «Сканировать QR»">
+  </div>
+
+  <section class="band" id="how" aria-labelledby="how-title">
+    <div class="w">
+      <h2 id="how-title">Как это работает</h2>
+      <p class="lead">Три шага от установки до поездки</p>
+      <ol class="steps">
+        <li class="card"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg><h3>Скачайте приложение</h3><p>Установите его из магазина приложений и войдите по номеру телефона.</p></li>
+        <li class="card"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-pin"/></svg><h3>Найдите самокат</h3><p>На карте видны ближайшие самокаты, их заряд и границы зоны покрытия.</p></li>
+        <li class="card"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-qr"/></svg><h3>Сканируйте и катайтесь</h3><p>Наведите камеру на QR-код на руле. После поездки припаркуйтесь в разрешённой зоне.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="w layout">
+    <div class="content">
+
+      <section class="panel" id="tariffs" aria-labelledby="tariffs-title">
+        <h2 id="tariffs-title">Тарифы</h2>
+        <p class="lead">Выберите, как удобнее платить</p>
+        <div class="tariffs">
+          <article class="card"><div class="card__head"><svg class="ico ico--sm" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><h3>Поминутно</h3></div><p class="price">8 ₽/мин</p><p>+ 50 ₽ за разблокировку. Платите только за время в пути.</p></article>
+          <article class="card"><div class="card__head"><svg class="ico ico--sm" aria-hidden="true" focusable="false"><use href="#i-cal"/></svg><h3>Посуточно</h3></div><p class="price">690 ₽/сутки</p><p>Безлимитные поездки в течение 24 часов, пауза без доплаты.</p></article>
+        </div>
+        <figure class="card chart">
+          <figcaption><p class="chart__title">Сколько стоит поездка</p></figcaption>
+          <ul class="legend"><li class="lg lg--min">Поминутно</li><li class="lg lg--day">Посуточно</li></ul>
+        <div class="row">
+          <p class="row__t">15 минут</p>
+          <div class="line"><div class="track"><span class="meter meter--min" style="--v:170"></span></div><span class="val"><span class="sr">Поминутно: </span>170 ₽</span></div>
+          <div class="line"><div class="track"><span class="meter meter--day" style="--v:690"></span></div><span class="val"><span class="sr">Посуточно: </span>690 ₽</span></div>
+        </div>
+        <div class="row">
+          <p class="row__t">1 час</p>
+          <div class="line"><div class="track"><span class="meter meter--min" style="--v:530"></span></div><span class="val"><span class="sr">Поминутно: </span>530 ₽</span></div>
+          <div class="line"><div class="track"><span class="meter meter--day" style="--v:690"></span></div><span class="val"><span class="sr">Посуточно: </span>690 ₽</span></div>
+        </div>
+        <div class="row">
+          <p class="row__t">2 часа</p>
+          <div class="line"><div class="track"><span class="meter meter--min" style="--v:1010"></span></div><span class="val"><span class="sr">Поминутно: </span>1010 ₽</span></div>
+          <div class="line"><div class="track"><span class="meter meter--day" style="--v:690"></span></div><span class="val"><span class="sr">Посуточно: </span>690 ₽</span></div>
+        </div>
+          <p class="chart__note">Поминутно: 50 ₽ за разблокировку + 8 ₽ за каждую минуту. Посуточный тариф выгоднее, если за день вы катаетесь дольше 80 минут.</p>
+        </figure>
+
+      </section>
+    </div>
+
+    <aside class="side" aria-label="Боковая панель">
+      <section class="panel" id="safety" aria-labelledby="safety-title">
+        <img src="images/scooter.png" width="800" height="500" loading="lazy" alt="Электросамокат Самокат: вид сбоку">
+        <h2 id="safety-title">Безопасность</h2>
+        <ul class="list">
+          <li><strong>Шлем.</strong> Надевайте его, особенно на скорости.</li>
+          <li><strong>Один человек.</strong> Ездить вдвоём запрещено.</li>
+          <li><strong>Правила дороги.</strong> В пешеходных зонах скорость ограничивается автоматически.</li>
+        </ul>
+      </section>
+      <section class="panel" aria-labelledby="side-cta-title">
+        <h2 id="side-cta-title">Готовы поехать?</h2>
+        <p class="lead">Первая поездка уже через минуту.</p>
+        <a class="btn" href="#download">Скачать приложение</a>
+      </section>
+    </aside>
+  </div>
+
+  <section class="w pros-wrap" id="pros" aria-labelledby="pros-title">
+    <div class="panel">
+      <h2 id="pros-title">Плюсы приложения</h2>
+      <p class="lead">Почему стоит скачать</p>
+
+      <!--
+        ПЛЮСЫ ПРИЛОЖЕНИЯ
+        Телефон и каждый плюс — отдельные картинки (папка images/).
+        Текст на плюсах — обычный HTML внутри <figcaption>, его можно менять здесь:
+          <strong> — крупный заголовок плюса, <span> — пояснение под ним.
+        Картинки plus-*.png — это пустые карточки с иконкой, текст на них не «запечён».
+      -->
+      <div class="pros">
+        <img class="pros__phone" src="images/phone.png" width="480" height="960" loading="lazy"
+             alt="Экран приложения: карта с самокатами и зарядом, оплата картой, кнопки «Сканировать QR» и «Бронь на 5 минут»">
+
+        <figure class="plus plus--qr">
+          <img src="images/plus-qr.png" width="660" height="206" loading="lazy" alt="">
+          <figcaption><strong>Разблокировка по QR</strong><span>за пару касаний</span></figcaption>
+        </figure>
+
+        <figure class="plus plus--map">
+          <img src="images/plus-map.png" width="660" height="206" loading="lazy" alt="">
+          <figcaption><strong>Карта с зарядом</strong><span>и зоной покрытия в реальном времени</span></figcaption>
+        </figure>
+
+        <figure class="plus plus--pay">
+          <img src="images/plus-pay.png" width="660" height="206" loading="lazy" alt="">
+          <figcaption><strong>Оплата картой</strong><span>прямо в приложении, без наличных</span></figcaption>
+        </figure>
+
+        <figure class="plus plus--booking">
+          <img src="images/plus-booking.png" width="660" height="206" loading="lazy" alt="">
+          <figcaption><strong>Бесплатная бронь</strong><span>самоката на несколько минут</span></figcaption>
+        </figure>
+
+        <figure class="plus plus--history">
+          <img src="images/plus-history.png" width="660" height="206" loading="lazy" alt="">
+          <figcaption><strong>История поездок</strong><span>промокоды и поддержка в чате</span></figcaption>
+        </figure>
+
+        <!-- Линии от плюсов к частям телефона (только на широких экранах) -->
+        <svg class="pros__lines" viewBox="0 0 1000 530" aria-hidden="true" focusable="false">
+          <g fill="none" stroke="#00c48c" stroke-width="3" stroke-linecap="round">
+            <path d="M340 158H390"/><path d="M340 297H390"/><path d="M340 456H390"/>
+            <path d="M660 285L610 348"/><path d="M660 450L610 399"/>
+          </g>
+          <g fill="#00c48c" stroke="#fff" stroke-width="2">
+            <circle cx="390" cy="158" r="5"/><circle cx="390" cy="297" r="5"/><circle cx="390" cy="456" r="5"/>
+            <circle cx="610" cy="348" r="5"/><circle cx="610" cy="399" r="5"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="download" id="download" aria-labelledby="download-title">
+    <div class="w">
+      <img class="banner" src="images/city.jpg" width="1600" height="500" loading="lazy" alt="Электросамокат на городской улице на фоне домов">
+      <h2 id="download-title">Скачайте приложение и начните кататься</h2>
+      <p class="lead">Бесплатно для iOS и Android</p>
+      <div class="cta">
+        <a class="btn" href="#top">Скачать в App Store</a>
+        <a class="btn btn--line" href="#top">Скачать в Google Play</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="w">© 2026 Самокат. Учебный проект.</div>
+</footer>
+
+
+<!-- Встроенный помощник сайта «Самокат» -->
+<style>
+  #scoot-chat-launcher{position:fixed;right:22px;bottom:22px;z-index:9998;border:0;border-radius:999px;padding:14px 18px;background:#00a978;color:#062d22;font:700 15px/1.2 Arial,sans-serif;box-shadow:0 5px 22px #0003;cursor:pointer}
+  #scoot-chat-panel{position:fixed;right:22px;bottom:84px;z-index:9999;width:min(360px,calc(100vw - 28px));height:490px;max-height:calc(100vh - 115px);display:none;flex-direction:column;overflow:hidden;border-radius:18px;background:#f7faf9;color:#172b25;box-shadow:0 8px 35px #0004;border:1px solid #cbded7;font:14px/1.45 Arial,sans-serif}
+  #scoot-chat-panel.scoot-open{display:flex}
+  #scoot-chat-head{display:flex;align-items:center;gap:10px;padding:14px;background:#073d30;color:#fff}
+  #scoot-chat-head strong{flex:1;font-size:15px}
+  #scoot-chat-close{border:0;background:transparent;color:#fff;font-size:23px;cursor:pointer}
+  #scoot-chat-messages{flex:1;overflow-y:auto;padding:13px;display:flex;flex-direction:column;gap:10px}
+  .scoot-msg{max-width:88%;padding:10px 12px;border-radius:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+  .scoot-bot{background:#e2eee9;align-self:flex-start}
+  .scoot-user{background:#d0f3e6;align-self:flex-end}
+  #scoot-chat-quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 9px}
+  #scoot-chat-quick button{border:1px solid #8ab7a7;background:#fff;color:#07543f;border-radius:15px;padding:6px 9px;font-size:12px;cursor:pointer}
+  #scoot-chat-form{display:flex;gap:7px;padding:10px;border-top:1px solid #d8e2de;background:#fff}
+  #scoot-chat-input{min-width:0;flex:1;border:1px solid #c8d4d0;border-radius:18px;padding:10px 12px;font-size:14px;outline-color:#00a978}
+  #scoot-chat-send{border:0;border-radius:18px;padding:0 15px;background:#00a978;color:#062d22;cursor:pointer}
+  #scoot-chat-send:disabled{opacity:.55;cursor:wait}
+  @media(max-width:480px){#scoot-chat-launcher{right:14px;bottom:14px}#scoot-chat-panel{right:14px;bottom:75px}}
+</style>
+<button id="scoot-chat-launcher" type="button" aria-label="Открыть помощника">💬 Помощник</button>
+<section id="scoot-chat-panel" aria-label="Чат с помощником" aria-live="polite">
+  <div id="scoot-chat-head"><span style="font-size:22px">🛴</span><strong>Помощник «Самокат»</strong><button id="scoot-chat-close" type="button" aria-label="Закрыть чат">×</button></div>
+  <div id="scoot-chat-messages"><div class="scoot-msg scoot-bot">Привет! Я помощник сайта «Самокат». Расскажу, как начать поездку, какие есть тарифы и правила безопасности.</div></div>
+  <div id="scoot-chat-quick">
+    <button type="button" data-q="Как начать поездку?">Как начать</button>
+    <button type="button" data-q="Какие есть тарифы?">Тарифы</button>
+    <button type="button" data-q="Какие правила безопасности?">Безопасность</button>
+  </div>
+  <form id="scoot-chat-form"><input id="scoot-chat-input" maxlength="1000" autocomplete="off" placeholder="Напишите вопрос..." aria-label="Ваш вопрос"><button id="scoot-chat-send" type="submit">➤</button></form>
+</section>
+<script>
+(() => {
+  const panel=document.getElementById('scoot-chat-panel'), launcher=document.getElementById('scoot-chat-launcher');
+  const close=document.getElementById('scoot-chat-close'), form=document.getElementById('scoot-chat-form');
+  const input=document.getElementById('scoot-chat-input'), messages=document.getElementById('scoot-chat-messages');
+  const send=document.getElementById('scoot-chat-send'), history=[];
+  launcher.addEventListener('click',()=>{panel.classList.add('scoot-open');input.focus()});
+  close.addEventListener('click',()=>panel.classList.remove('scoot-open'));
+  function addMessage(text,who){const el=document.createElement('div');el.className='scoot-msg '+(who==='user'?'scoot-user':'scoot-bot');el.textContent=text;messages.appendChild(el);messages.scrollTop=messages.scrollHeight;return el}
+  function localAnswer(raw){
+    const q=raw.toLowerCase().replaceAll('ё','е');
+    if(/(привет|здравствуй|добрый день|добрый вечер)/.test(q))return 'Здравствуйте! Чем могу помочь с арендой электросамоката?';
+    if(/(как начать|начать поезд|аренд|разблок|qr|куар)/.test(q))return '1. Скачайте приложение и войдите по номеру телефона. 2. Найдите самокат на карте. 3. Отсканируйте QR-код на руле. После поездки припаркуйтесь в разрешённой зоне.';
+    if(/(тариф|сколько стоит|цена|стоимост|поминут|посуточ)/.test(q))return 'На сайте указаны два тарифа:\n• Поминутно: 8 ₽/мин + 50 ₽ за разблокировку.\n• Посуточно: 690 ₽ за 24 часа, безлимитные поездки и пауза без доплаты.\nПримеры на странице: 15 минут — 170 ₽, 1 час — 530 ₽, 2 часа — 1 010 ₽. Это данные учебного макета.';
+    if(/(безопас|шлем|вдвоем|вдвоём|правил)/.test(q))return 'На сайте указаны правила: надевайте шлем, не катайтесь вдвоём на одном самокате и соблюдайте правила движения. В пешеходных зонах скорость ограничивается автоматически.';
+    if(/(карта|найти самокат|где самокат|заряд|зона покрыт)/.test(q))return 'Откройте карту в приложении: на ней отображаются ближайшие самокаты, уровень их заряда и границы зоны покрытия.';
+    if(/(приложен|скачать|установить|app store|google play|rustore)/.test(q))return 'На странице есть раздел «Скачать» со ссылками на App Store, Google Play и RuStore. В макете ссылки ведут к разделу страницы, реальные ссылки на магазины пока не добавлены.';
+    if(/(брон|пауза)/.test(q))return 'В описании преимуществ указана бесплатная бронь самоката на несколько минут. Для посуточного тарифа также указана пауза без доплаты.';
+    if(/(поддержк|контакт|телефон|почт|связаться)/.test(q))return 'В предоставленном макете контактные данные службы поддержки не указаны. Проверьте раздел поддержки в приложении, если он доступен.';
+    return null;
+  }
+  async function ask(text){
+    addMessage(text,'user');history.push({role:'user',content:text});
+    const local=localAnswer(text);
+    if(local){addMessage(local,'bot');history.push({role:'assistant',content:local});return}
+    const pending=addMessage('Секунду, ищу ответ…','bot');send.disabled=true;
+    try{
+      const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:text,history:history.slice(-10,-1)})});
+      const data=await response.json();if(!response.ok)throw new Error(data.error||'Ошибка запроса');
+      pending.textContent=data.reply;history.push({role:'assistant',content:data.reply});
+    }catch(error){pending.textContent='ИИ сейчас недоступен. Попробуйте позже или задайте вопрос о начале поездки, тарифах и безопасности.';console.error(error)}
+    finally{send.disabled=false;messages.scrollTop=messages.scrollHeight}
+  }
+  form.addEventListener('submit',async e=>{e.preventDefault();const text=input.value.trim();if(!text||send.disabled)return;input.value='';await ask(text)});
+  document.querySelectorAll('#scoot-chat-quick button').forEach(b=>b.addEventListener('click',()=>ask(b.dataset.q)));
+})();
+</script>
+
+</body>
+</html>
